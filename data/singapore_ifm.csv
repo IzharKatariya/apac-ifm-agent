@@ -1,0 +1,4 @@
+site,month,work_orders_opened,work_orders_closed,sla_compliance_pct,hvac_energy_cost_usd,vendor_maintenance_cost_usd,open_critical_incidents,incident_root_cause_note
+Singapore,2026-10,315,310,95.6,61000.0,28500.0,1,Normal commercial tower operation; scheduled BMS sensor calibration completed on Tower B.
+Singapore,2026-11,320,314,95.2,62500.0,29000.0,2,Chiller #2 condenser fouling flagged during routine inspection; elevated kW/TR energy draw observed in final week of November.
+Singapore,2026-12,338,326,94.1,77500.0,33500.0,2,HVAC energy cost spiked +24.0% MoM due to Chiller #2 plant inefficiency (fouled condenser tubes) combined with extended after-hours cooling for year-end operations and emergency descaling maintenance.

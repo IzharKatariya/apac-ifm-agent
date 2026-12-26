@@ -1,0 +1,4 @@
+site,month,work_orders_opened,work_orders_closed,sla_compliance_pct,hvac_energy_cost_usd,vendor_maintenance_cost_usd,open_critical_incidents,incident_root_cause_note
+Bengaluru,2026-10,410,402,96.8,42500.0,31200.0,1,Routine campus operations; minor UPS battery replacement completed within SLA.
+Bengaluru,2026-11,425,414,96.5,43100.0,31800.0,1,Early signs of mechanical vendor technician attrition; temporary shift overtime absorbed preventive maintenance load.
+Bengaluru,2026-12,468,394,84.2,44200.0,34600.0,4,"Sharp SLA compliance drop (-12.3 pp MoM) driven by HVAC vendor technician shortage (5 unfilled roles), creating a 74-ticket backlog in preventive HVAC work orders and delayed response on 4 critical AHU faults."

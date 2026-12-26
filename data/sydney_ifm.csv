@@ -1,0 +1,4 @@
+site,month,work_orders_opened,work_orders_closed,sla_compliance_pct,hvac_energy_cost_usd,vendor_maintenance_cost_usd,open_critical_incidents,incident_root_cause_note
+Sydney,2026-10,260,258,97.9,34200.0,24100.0,0,Benchmark performance; predictive BMS scheduling stabilized HVAC load with zero critical incidents.
+Sydney,2026-11,268,266,98.1,34900.0,24400.0,1,Sustained 98%+ SLA performance; single minor fire-panel false alarm resolved within 25 minutes.
+Sydney,2026-12,274,272,98.4,35800.0,24700.0,0,APAC benchmark site; 98.4% SLA compliance achieved via disciplined preventive maintenance cadence and cross-trained on-site engineering technicians.

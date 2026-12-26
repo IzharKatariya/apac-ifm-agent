@@ -1,0 +1,4 @@
+Site Name,Reporting Month,WOs Opened,WOs Closed,SLA %,HVAC Energy Cost,Vendor Maintenance Cost,Critical Incidents,Root Cause Note,Currency
+Tokyo,Oct 2026,295,289,96.4,8200000.0,4100000.0,0,Steady Tokyo hub operations; automated VAV damper tuning completed on floors 12-18.,JPY
+Tokyo,Nov 2026,304,296,95.8,8450000.0,4250000.0,1,Single critical alert from seismic backup generator transfer switch test; resolved in 40 mins.,JPY
+Tokyo,Dec 2026,312,305,96.2,8600000.0,4300000.0,0,Strong winter heating efficiency; all preventive boiler and BMS checks closed on schedule.,JPY
